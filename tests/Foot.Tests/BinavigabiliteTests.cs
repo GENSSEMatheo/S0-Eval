@@ -6,7 +6,7 @@ namespace Foot.Tests;
 public class BinavigabiliteTests
 {
     // Kahoot Q6 — sens Joueur → Equipe.
-    // Kahoot Q18 — Assert.Same : les deux désignent le MÊME objet (Assert.Equal compare des valeurs).
+    // Q18 — Assert.Same : les deux désignent le MÊME objet (Assert.Equal compare des valeurs).
     [Fact]
     public void Un_joueur_connait_son_equipe()
     {
